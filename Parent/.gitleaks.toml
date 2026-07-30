@@ -1,9 +1,0 @@
-title = "My Custom Gitleaks Rules"
-
-[[rules]]
-id = "terraform-admin-password"
-description = "Detect Terraform admin_password"
-
-regex = '''password\s*=\s*".*"'''
-
-tags = ["terraform", "password", "custom", "my_password"]
