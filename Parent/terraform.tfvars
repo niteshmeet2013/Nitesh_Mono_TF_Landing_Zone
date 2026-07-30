@@ -3,6 +3,10 @@ rgp = {
     name     = "dadaji"
     location = "central india"
   }
+  rg2 = {
+    name     = "badedadaji"
+    location = "central india"
+  }
 }
 
 vnetp = {
